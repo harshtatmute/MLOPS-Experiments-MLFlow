@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/472462136755722818/48d5041f66b447f6962f9ff63b652801/artifacts
+end_time: 1756360222540
+entry_point_name: ''
+experiment_id: '472462136755722818'
+lifecycle_stage: active
+run_id: 48d5041f66b447f6962f9ff63b652801
+run_name: enchanting-loon-896
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756360192946
+status: 3
+tags: []
+user_id: admin

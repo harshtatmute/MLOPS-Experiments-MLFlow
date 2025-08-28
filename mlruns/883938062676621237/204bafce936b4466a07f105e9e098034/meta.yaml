@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/883938062676621237/204bafce936b4466a07f105e9e098034/artifacts
+end_time: 1756375397196
+entry_point_name: ''
+experiment_id: '883938062676621237'
+lifecycle_stage: active
+run_id: 204bafce936b4466a07f105e9e098034
+run_name: invincible-sheep-66
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756375359626
+status: 3
+tags: []
+user_id: admin

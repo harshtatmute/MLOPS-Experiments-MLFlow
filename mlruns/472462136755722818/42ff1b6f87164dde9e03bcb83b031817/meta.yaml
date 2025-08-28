@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/472462136755722818/42ff1b6f87164dde9e03bcb83b031817/artifacts
+end_time: 1756297044359
+entry_point_name: ''
+experiment_id: '472462136755722818'
+lifecycle_stage: active
+run_id: 42ff1b6f87164dde9e03bcb83b031817
+run_name: glamorous-snake-494
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756297031976
+status: 3
+tags: []
+user_id: admin

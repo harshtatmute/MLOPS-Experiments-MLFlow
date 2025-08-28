@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/472462136755722818/748c77d0729b424dbed0a60588e069d5/artifacts
+end_time: 1756297239835
+entry_point_name: ''
+experiment_id: '472462136755722818'
+lifecycle_stage: active
+run_id: 748c77d0729b424dbed0a60588e069d5
+run_name: languid-ox-252
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756297232548
+status: 3
+tags: []
+user_id: admin

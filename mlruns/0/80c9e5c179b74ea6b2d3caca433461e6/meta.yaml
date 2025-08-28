@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/80c9e5c179b74ea6b2d3caca433461e6/artifacts
+end_time: 1756296857525
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 80c9e5c179b74ea6b2d3caca433461e6
+run_name: calm-deer-102
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756296856128
+status: 4
+tags: []
+user_id: admin
